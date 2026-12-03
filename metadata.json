@@ -1,6 +1,18 @@
 {
   "name": "TerraPulse",
   "symbol": "TP9S",
-  "description": "TerraPulse (TP9S) is a Solana Mainnet token with a fixed supply of 1,000,000,000 tokens.",
-  "image": ""
+  "description": "TerraPulse (TP9S) is a Solana SPL token with a fixed total supply of 1,000,000,000 tokens.",
+  "image": "https://raw.githubusercontent.com/dafallh85/TerraPulse-TP9S/main/TP9S_logo_PNG.png",
+  "external_url": "https://github.com/dafallh85/TerraPulse-TP9S",
+  "seller_fee_basis_points": 0,
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/dafallh85/TerraPulse-TP9S/main/TP9S_logo_PNG.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
 }
