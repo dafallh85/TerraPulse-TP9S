@@ -1,11 +1,36 @@
 {
   "name": "TerraPulse",
   "symbol": "TP9S",
-  "description": "TerraPulse (TP9S) is a Solana SPL token with a fixed total supply of 1,000,000,000 tokens.",
+  "description": "TerraPulse is a Solana-based community initiative focused on tracking the Solana ecosystem through blockchain updates, ecosystem discoveries, Web3 insights, and community engagement.",
   "image": "https://raw.githubusercontent.com/dafallh85/TerraPulse-TP9S/main/TP9S_logo_PNG.png",
-  "external_url": "https://github.com/dafallh85/TerraPulse-TP9S",
+  "external_url": "https://terrapulse.sbs/",
   "seller_fee_basis_points": 0,
-  "attributes": [],
+  "attributes": [
+    {
+      "trait_type": "Blockchain",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Network",
+      "value": "Solana Mainnet"
+    },
+    {
+      "trait_type": "Token Standard",
+      "value": "SPL Token"
+    },
+    {
+      "trait_type": "Project Category",
+      "value": "Community Initiative"
+    },
+    {
+      "trait_type": "Project Focus",
+      "value": "Solana Ecosystem"
+    },
+    {
+      "trait_type": "Total Supply",
+      "value": "1000000000"
+    }
+  ],
   "properties": {
     "files": [
       {
@@ -14,5 +39,14 @@
       }
     ],
     "category": "image"
-  }
+  },
+  "website": "https://terrapulse.sbs/",
+  "email": "tp9s@terrapulse.sbs",
+  "github": "https://github.com/dafallh85/TerraPulse-TP9S",
+  "twitter": "https://x.com/terrapulse9",
+  "telegram": "https://t.me/+_qxYdEQ68FVIYjhk",
+  "network": "Solana Mainnet",
+  "token_standard": "SPL Token",
+  "total_supply": "1000000000",
+  "mint_address": "9XBi9qiqpUxfawVcTp98V5i1iDuXCvZcpd453a9upys7"
 }
